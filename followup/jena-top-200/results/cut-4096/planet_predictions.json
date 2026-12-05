@@ -1,0 +1,308 @@
+{
+  "beams": {
+    "2": {
+      "uncertainty_valid": true,
+      "median": {
+        "semimajor_axis_au": 28.063517918691964,
+        "semimajor_axis_up": 0.3840549040959215,
+        "semimajor_axis_down": 0.18165336830138912,
+        "mass_mearth": 18.605621041318063,
+        "mass_up": 0.2563042172567825,
+        "mass_down": 0.19397053617466126,
+        "stirring_eccentricity": 0.00029832550188820846,
+        "stirring_eccentricity_up": 9.240863481640254e-06,
+        "stirring_eccentricity_down": 1.597196871494249e-05
+      },
+      "pearce_wyatt": {
+        "semimajor_axis_au": 26.849052192610195,
+        "semimajor_axis_up": 0.3634496482739551,
+        "semimajor_axis_down": 0.17198183923279986,
+        "mass_mearth": 17.800451527911342,
+        "mass_up": 0.2430602423201252,
+        "mass_down": 0.18477000218174802,
+        "stirring_eccentricity": 0.00035607621426474086,
+        "stirring_eccentricity_up": 1.0975520134159163e-05,
+        "stirring_eccentricity_down": 1.8893951328480852e-05
+      },
+      "all_clearance_models": {
+        "Wisdom (1980)": {
+          "semimajor_axis_au": 28.12592234822527,
+          "mass_mearth": 18.64699408551588
+        },
+        "Duncan et al. (1989)": {
+          "semimajor_axis_au": 27.83406189934614,
+          "mass_mearth": 18.453495717829924
+        },
+        "Gladman (1993)": {
+          "semimajor_axis_au": 28.098771417453687,
+          "mass_mearth": 18.62899349377543
+        },
+        "Malhotra (1998)": {
+          "semimajor_axis_au": 27.97134679048709,
+          "mass_mearth": 18.544513197059246
+        },
+        "Pearce & Wyatt (2014)": {
+          "semimajor_axis_au": 26.849052192610195,
+          "mass_mearth": 17.800451527911342
+        },
+        "Lazzoni et al. (2018)": {
+          "semimajor_axis_au": 28.12592234822527,
+          "mass_mearth": 18.64699408551588
+        },
+        "Morrison & Malhotra (2015)": {
+          "semimajor_axis_au": 28.063517918691964,
+          "mass_mearth": 18.605621041318063
+        }
+      },
+      "four_planet_chain": {
+        "semimajor_axes_au": [
+          4.0,
+          7.860569380921955,
+          15.447137748071938,
+          30.355824501344514
+        ],
+        "semimajor_axes_up": [
+          0.0,
+          0.03631908266565009,
+          0.14307410351381122,
+          0.4227165275740532
+        ],
+        "semimajor_axes_down": [
+          0.0,
+          0.017289238288873854,
+          0.06787689911632988,
+          0.19986169509753182
+        ],
+        "spacing_implied_mass_mearth": 15.696665866772136,
+        "spacing_implied_mass_up": 0.33839471496833345,
+        "spacing_implied_mass_down": 0.21168108085831658,
+        "exact_equation_1_mass_mearth": 17.21918843178313,
+        "age_based_clearing_floor_mearth": 0.14638845973543604
+      }
+    },
+    "3": {
+      "uncertainty_valid": false,
+      "median": {
+        "semimajor_axis_au": 28.075960723518595,
+        "semimajor_axis_up": null,
+        "semimajor_axis_down": null,
+        "mass_mearth": 18.611771716031107,
+        "mass_up": null,
+        "mass_down": null,
+        "stirring_eccentricity": 0.00029853063092729346,
+        "stirring_eccentricity_up": null,
+        "stirring_eccentricity_down": null
+      },
+      "pearce_wyatt": {
+        "semimajor_axis_au": 26.860827448827816,
+        "semimajor_axis_up": null,
+        "semimajor_axis_down": null,
+        "mass_mearth": 17.80625046118477,
+        "mass_up": null,
+        "mass_down": null,
+        "stirring_eccentricity": 0.000356327901946252,
+        "stirring_eccentricity_up": null,
+        "stirring_eccentricity_down": null
+      },
+      "all_clearance_models": {
+        "Wisdom (1980)": {
+          "semimajor_axis_au": 28.138414879878383,
+          "mass_mearth": 18.653173059776115
+        },
+        "Duncan et al. (1989)": {
+          "semimajor_axis_au": 27.84640003995026,
+          "mass_mearth": 18.45959416173038
+        },
+        "Gladman (1993)": {
+          "semimajor_axis_au": 28.111217385730722,
+          "mass_mearth": 18.635143630353937
+        },
+        "Malhotra (1998)": {
+          "semimajor_axis_au": 27.98375747199675,
+          "mass_mearth": 18.55064946679807
+        },
+        "Pearce & Wyatt (2014)": {
+          "semimajor_axis_au": 26.860827448827816,
+          "mass_mearth": 17.80625046118477
+        },
+        "Lazzoni et al. (2018)": {
+          "semimajor_axis_au": 28.138414879878383,
+          "mass_mearth": 18.653173059776115
+        },
+        "Morrison & Malhotra (2015)": {
+          "semimajor_axis_au": 28.075960723518595,
+          "mass_mearth": 18.611771716031107
+        }
+      },
+      "four_planet_chain": {
+        "semimajor_axes_au": [
+          4.0,
+          7.861751226859272,
+          15.451783088255812,
+          30.36951866281463
+        ],
+        "semimajor_axes_up": null,
+        "semimajor_axes_down": null,
+        "spacing_implied_mass_mearth": 15.706390405561926,
+        "spacing_implied_mass_up": null,
+        "spacing_implied_mass_down": null,
+        "exact_equation_1_mass_mearth": 17.22985621736606,
+        "age_based_clearing_floor_mearth": 0.1464875293526171
+      }
+    },
+    "5": {
+      "uncertainty_valid": true,
+      "median": {
+        "semimajor_axis_au": 28.363641864727978,
+        "semimajor_axis_up": 0.0067659569554903475,
+        "semimajor_axis_down": 0.4409979543508011,
+        "mass_mearth": 18.75378356408216,
+        "mass_up": 0.17395083921875099,
+        "mass_down": 0.27834671763687047,
+        "stirring_eccentricity": 0.0002941631231937418,
+        "stirring_eccentricity_up": 1.7927048569348836e-05,
+        "stirring_eccentricity_down": 2.7288800980959433e-06
+      },
+      "pearce_wyatt": {
+        "semimajor_axis_au": 27.133055574526924,
+        "semimajor_axis_up": 0.007987516300130003,
+        "semimajor_axis_down": 0.41735237409355386,
+        "mass_mearth": 17.94013103478618,
+        "mass_up": 0.16610973566728018,
+        "mass_down": 0.26375244426024236,
+        "stirring_eccentricity": 0.00035127024118106307,
+        "stirring_eccentricity_up": 2.1169943151722093e-05,
+        "stirring_eccentricity_down": 3.3429974335021206e-06
+      },
+      "all_clearance_models": {
+        "Wisdom (1980)": {
+          "semimajor_axis_au": 28.427249383392315,
+          "mass_mearth": 18.795840280344773
+        },
+        "Duncan et al. (1989)": {
+          "semimajor_axis_au": 28.13166136539806,
+          "mass_mearth": 18.60040015527071
+        },
+        "Gladman (1993)": {
+          "semimajor_axis_au": 28.398969367417813,
+          "mass_mearth": 18.77714178946324
+        },
+        "Malhotra (1998)": {
+          "semimajor_axis_au": 28.270697647765466,
+          "mass_mearth": 18.692329688139132
+        },
+        "Pearce & Wyatt (2014)": {
+          "semimajor_axis_au": 27.133055574526924,
+          "mass_mearth": 17.94013103478618
+        },
+        "Lazzoni et al. (2018)": {
+          "semimajor_axis_au": 28.427249383392315,
+          "mass_mearth": 18.795840280344773
+        },
+        "Morrison & Malhotra (2015)": {
+          "semimajor_axis_au": 28.363641864727978,
+          "mass_mearth": 18.75378356408216
+        }
+      },
+      "four_planet_chain": {
+        "semimajor_axes_au": [
+          4.0,
+          7.888980385917951,
+          15.559002882349532,
+          30.68616714082409
+        ],
+        "semimajor_axes_up": [
+          0.0,
+          0.0005223502145916825,
+          0.002060473511182437,
+          0.00609583997464469
+        ],
+        "semimajor_axes_down": [
+          0.0,
+          0.04181395168615243,
+          0.16449762071597895,
+          0.4853559006501733
+        ],
+        "spacing_implied_mass_mearth": 15.931012182711125,
+        "spacing_implied_mass_up": 0.1593686761843071,
+        "spacing_implied_mass_down": 0.3795374801931202,
+        "exact_equation_1_mass_mearth": 17.476265533805783,
+        "age_based_clearing_floor_mearth": 0.14878452423477334
+      }
+    },
+    "10": {
+      "uncertainty_valid": false,
+      "median": {
+        "semimajor_axis_au": 28.72920242369185,
+        "semimajor_axis_up": null,
+        "semimajor_axis_down": null,
+        "mass_mearth": 18.933710152222314,
+        "mass_up": null,
+        "mass_down": null,
+        "stirring_eccentricity": 0.00029566723124105354,
+        "stirring_eccentricity_up": null,
+        "stirring_eccentricity_down": null
+      },
+      "pearce_wyatt": {
+        "semimajor_axis_au": 27.478927261207502,
+        "semimajor_axis_up": null,
+        "semimajor_axis_down": null,
+        "mass_mearth": 18.10972808729039,
+        "mass_up": null,
+        "mass_down": null,
+        "stirring_eccentricity": 0.0003532631599366139,
+        "stirring_eccentricity_up": null,
+        "stirring_eccentricity_down": null
+      },
+      "all_clearance_models": {
+        "Wisdom (1980)": {
+          "semimajor_axis_au": 28.7942856170334,
+          "mass_mearth": 18.976602617538155
+        },
+        "Duncan et al. (1989)": {
+          "semimajor_axis_au": 28.494147180592467,
+          "mass_mearth": 18.778799209100136
+        },
+        "Gladman (1993)": {
+          "semimajor_axis_au": 28.764613613099545,
+          "mass_mearth": 18.95704756293434
+        },
+        "Malhotra (1998)": {
+          "semimajor_axis_au": 28.635321430019275,
+          "mass_mearth": 18.87183876794982
+        },
+        "Pearce & Wyatt (2014)": {
+          "semimajor_axis_au": 27.478927261207502,
+          "mass_mearth": 18.10972808729039
+        },
+        "Lazzoni et al. (2018)": {
+          "semimajor_axis_au": 28.7942856170334,
+          "mass_mearth": 18.976602617538155
+        },
+        "Morrison & Malhotra (2015)": {
+          "semimajor_axis_au": 28.72920242369185,
+          "mass_mearth": 18.933710152222314
+        }
+      },
+      "four_planet_chain": {
+        "semimajor_axes_au": [
+          4.0,
+          7.923320278731007,
+          15.694751059837502,
+          31.088634835511364
+        ],
+        "semimajor_axes_up": null,
+        "semimajor_axes_down": null,
+        "spacing_implied_mass_mearth": 16.215845669428926,
+        "spacing_implied_mass_up": null,
+        "spacing_implied_mass_down": null,
+        "exact_equation_1_mass_mearth": 17.788726888408352,
+        "age_based_clearing_floor_mearth": 0.15172119994731115
+      }
+    },
+    "20": {
+      "status": "No pair of half-maximum edges in the unchanged 30-60 au fit interval",
+      "uncertainty_valid": false
+    }
+  }
+}

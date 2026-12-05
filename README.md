@@ -12,6 +12,10 @@ would infer. The high-resolution result is Neptune-like: the Pearce--Wyatt
 single-planet model gives approximately 32.6 au and 20.6 Earth masses from the
 2-au image.
 
+The [Jena catalogue follow-up](followup/jena-top-200/) compares these results
+with the debiased population, including the top-200 weight exclusion and the
+dense orbit sampling check.
+
 ## Reproduce the analysis
 
 Install [uv](https://docs.astral.sh/uv/), then run:

@@ -1,0 +1,165 @@
+{
+  "2": {
+    "best_model": "Double Gaussian",
+    "inner": 30.355824501344514,
+    "inner_up": 0.4227165275740532,
+    "inner_down": 0.19986169509753182,
+    "outer": 47.411497059245434,
+    "outer_up": 0.18416087608877518,
+    "outer_down": 0.20148569915519943,
+    "half_max": 0.4912542485865788,
+    "valid_draws": 4205,
+    "uncertainty_valid": true,
+    "ranking_bic": {
+      "Double Gaussian": -190.07385710353077,
+      "Triple Gaussian": -186.85125420320506,
+      "Triple power law": -154.19796875190653,
+      "Asymmetric Gaussian": -151.9647717523236,
+      "Power law + erf": -144.04806773134837,
+      "Gaussian": -141.17932310917516,
+      "Gaussian + double PL": -127.89438264758151,
+      "Double power law": -57.469628330482124
+    },
+    "ranking_aic": {
+      "Triple Gaussian": -199.15691667308332,
+      "Double Gaussian": -198.27763208344962,
+      "Triple power law": -162.40174373182538,
+      "Asymmetric Gaussian": -157.4339550722695,
+      "Power law + erf": -149.51725105129427,
+      "Gaussian": -145.28121059913457,
+      "Gaussian + double PL": -137.46545345748683,
+      "Double power law": -62.93881165042802
+    }
+  },
+  "3": {
+    "best_model": "Triple Gaussian",
+    "inner": 30.36951866281463,
+    "outer": 47.43623901452546,
+    "half_max": 0.49616194036218236,
+    "inner_up": null,
+    "inner_down": null,
+    "outer_up": null,
+    "outer_down": null,
+    "uncertainty_valid": false,
+    "uncertainty_failure": "only 0 valid covariance draws",
+    "valid_draws": null,
+    "ranking_bic": {
+      "Triple Gaussian": -209.55376232173197,
+      "Double Gaussian": -204.8147402460968,
+      "Triple power law": -157.70350057025394,
+      "Asymmetric Gaussian": -153.99180457526163,
+      "Power law + erf": -145.43424699777037,
+      "Gaussian": -142.05998570249486,
+      "Gaussian + double PL": -128.80772223906047,
+      "Double power law": -56.437272323484194
+    },
+    "ranking_aic": {
+      "Triple Gaussian": -221.85942479161022,
+      "Double Gaussian": -213.01851522601564,
+      "Triple power law": -165.90727555017278,
+      "Asymmetric Gaussian": -159.46098789520752,
+      "Power law + erf": -150.90343031771627,
+      "Gaussian": -146.16187319245427,
+      "Gaussian + double PL": -138.37879304896578,
+      "Double power law": -61.90645564343009
+    }
+  },
+  "5": {
+    "best_model": "Triple Gaussian",
+    "inner": 30.68616714082409,
+    "inner_up": 0.00609583997464469,
+    "inner_down": 0.4853559006501733,
+    "outer": 47.684040820079204,
+    "outer_up": 0.04246066824703121,
+    "outer_down": 0.06974707895755472,
+    "half_max": 0.5025408018390832,
+    "valid_draws": 2011,
+    "uncertainty_valid": true,
+    "ranking_bic": {
+      "Triple Gaussian": -261.29431291685603,
+      "Double Gaussian": -211.64945911080557,
+      "Triple power law": -162.71965502423393,
+      "Asymmetric Gaussian": -156.84602991641844,
+      "Power law + erf": -148.20754174906793,
+      "Gaussian": -144.41896757059632,
+      "Gaussian + double PL": -131.28817512386632,
+      "Double power law": -54.99766147846405
+    },
+    "ranking_aic": {
+      "Triple Gaussian": -273.5999753867343,
+      "Double Gaussian": -219.8532340907244,
+      "Triple power law": -170.92343000415278,
+      "Asymmetric Gaussian": -162.31521323636434,
+      "Power law + erf": -153.67672506901383,
+      "Gaussian": -148.52085506055573,
+      "Gaussian + double PL": -140.85924593377163,
+      "Double power law": -60.46684479840995
+    }
+  },
+  "10": {
+    "best_model": "Triple Gaussian",
+    "inner": 31.088634835511364,
+    "outer": 48.2496869657212,
+    "half_max": 0.5003800266764173,
+    "inner_up": null,
+    "inner_down": null,
+    "outer_up": null,
+    "outer_down": null,
+    "uncertainty_valid": false,
+    "uncertainty_failure": "only 57 valid covariance draws",
+    "valid_draws": null,
+    "ranking_bic": {
+      "Triple Gaussian": -303.83303391092704,
+      "Triple power law": -244.5368624047878,
+      "Double Gaussian": -227.9765550334244,
+      "Power law + erf": -198.231069257379,
+      "Asymmetric Gaussian": -197.05272362554484,
+      "Gaussian": -192.3884434145116,
+      "Gaussian + double PL": -186.05064531085452,
+      "Double power law": -53.51551801433173
+    },
+    "ranking_aic": {
+      "Triple Gaussian": -316.1386963808053,
+      "Triple power law": -252.74063738470664,
+      "Double Gaussian": -236.18033001334325,
+      "Power law + erf": -203.7002525773249,
+      "Asymmetric Gaussian": -202.52190694549074,
+      "Gaussian": -196.49033090447102,
+      "Gaussian + double PL": -195.62171612075983,
+      "Double power law": -58.98470133427763
+    }
+  },
+  "20": {
+    "best_model": "Triple Gaussian",
+    "inner": null,
+    "outer": null,
+    "half_max": 0.5004983188406517,
+    "inner_up": null,
+    "inner_down": null,
+    "outer_up": null,
+    "outer_down": null,
+    "uncertainty_valid": false,
+    "uncertainty_failure": "index -1 is out of bounds for axis 0 with size 0",
+    "valid_draws": null,
+    "ranking_bic": {
+      "Triple Gaussian": -385.6401906149579,
+      "Triple power law": -357.322651890521,
+      "Double Gaussian": -304.15714996953886,
+      "Power law + erf": -235.78676446780838,
+      "Gaussian + double PL": -225.39599173257656,
+      "Gaussian": -222.9185812553179,
+      "Asymmetric Gaussian": -220.67870294893928,
+      "Double power law": -57.94856969025379
+    },
+    "ranking_aic": {
+      "Triple Gaussian": -397.94585308483613,
+      "Triple power law": -365.5264268704398,
+      "Double Gaussian": -312.3609249494577,
+      "Power law + erf": -241.25594778775428,
+      "Gaussian + double PL": -234.96706254248187,
+      "Gaussian": -227.0204687452773,
+      "Asymmetric Gaussian": -226.14788626888517,
+      "Double power law": -63.41775301019969
+    }
+  }
+}

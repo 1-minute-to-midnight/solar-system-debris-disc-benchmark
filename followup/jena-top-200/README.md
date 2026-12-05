@@ -1,0 +1,48 @@
+# Jena catalogue follow-up
+
+This supplement compares the original JPL benchmark with synthetic images made from the
+debiased trans-Neptunian object catalogue supplied by Tobias Morgner (University of Jena).
+It records the effect of weighting by the catalogue's debiasing factor, `N_deb`, and of
+excluding the 200 entries with the largest factors. The cut was ranked by weight and was
+independent of projected location. The full run uses 6,375 catalogue entries. The cut leaves
+6,175 entries carrying 0.01433% of the summed debiasing weight in the full catalogue.
+
+The original sampling uses two points per non-resonant orbit. The dense runs use 2,048 or
+4,096 uniform mean-anomaly midpoints per non-resonant orbit, while resonant objects retain
+their positions at the reference epoch in all runs. Each object's debiasing weight is
+distributed over its samples. The images use linear peak normalisation per panel. We
+recover radial profiles and compare the two half-maximum crossings of the selected fit,
+starting the radial bins at 30 au. The JSON files record all five beam sizes and any
+unavailable edge pairs or fit uncertainties.
+
+| Catalogue | Positions per non-resonant orbit | Beam (au) | Inner edge (au) | Outer edge (au) | Width (au) | Pearce orbit (au) | Pearce mass (Earth masses) |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Original JPL | 2 | 2 | 37.06 | 47.12 | 10.06 | 32.59 | 20.56 |
+| Original JPL | 2 | 5 | 36.93 | 47.29 | 10.36 | 32.48 | 20.51 |
+| Jena full catalogue | 2,048 | 2 | 44.28 | 45.55 | 1.28 | 38.74 | 23.37 |
+| Jena full catalogue | 2,048 | 5 | 43.53 | 46.23 | 2.70 | 38.11 | 23.09 |
+| Jena top-200 cut | 2 | 2 | 30.49 | 46.86 | 16.37 | 26.96 | 17.86 |
+| Jena top-200 cut | 2 | 5 | 30.45 | 47.42 | 16.97 | 26.93 | 17.84 |
+| Jena top-200 cut | 2,048 | 2 | 30.35 | 47.41 | 17.06 | 26.85 | 17.80 |
+| Jena top-200 cut | 2,048 | 5 | 30.69 | 47.68 | 17.00 | 27.13 | 17.94 |
+| Jena top-200 cut | 4,096 | 2 | 30.36 | 47.41 | 17.06 | 26.85 | 17.80 |
+| Jena top-200 cut | 4,096 | 5 | 30.69 | 47.68 | 17.00 | 27.13 | 17.94 |
+
+For comparison, Neptune's semimajor axis is 30.07 au and its mass is 17.10 Earth masses.
+At 2 au, dense sampling smooths much of the fine structure in the cut image and changes
+the inferred orbit by about 0.11 au relative to the equivalent two-position run.
+The broader fitted belt relative to the JPL benchmark is mostly due to its smaller inner
+half-maximum radius. A separate check extending the fit down to 25 au gives inner edges
+of 30.95 au and 30.88 au at 2 and 5 au, respectively, for the dense cut. At both beam
+sizes the cut improves the mass estimate relative to JPL and slightly worsens the
+orbital estimate. The table reports nominal estimates for the stated selection and model.
+The cut is one tested selection of the supplied parent-body catalogue.
+
+- [Radial-profile comparison with the original JPL run](figures/original_vs_tobias_radial_profiles.png)
+- [2 au image and radial-profile comparison for two and 2,048 positions per orbit](figures/sampling_comparison_2au.png)
+- [Machine-readable edges and predictions](results/)
+
+This supplement contains derived figures and fit outputs. The orbital catalogue was
+provided by Tobias Morgner and is separate from these repository outputs. Recreating
+the Jena images from orbital records requires access to that catalogue. The root
+reproduction command runs the archived JPL benchmark.
