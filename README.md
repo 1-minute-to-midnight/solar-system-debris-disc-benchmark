@@ -5,18 +5,13 @@ Reproducible code and compact derived data for the MNRAS manuscript
 debris-disc planet predictions in our Solar System* by Rishin Georgy Anil,
 Avaneesh Subramanian, and Tim D. Pearce.
 
-The benchmark turns the Kuiper Belt into synthetic face-on ALMA-like images,
-recovers its radial surface-density profile at 2--20 au physical resolution,
-and asks what standard single- and multi-planet debris-disc prescriptions
-would infer. The high-resolution result is Neptune-like: the Pearce--Wyatt
-single-planet model gives approximately 32.6 au and 20.6 Earth masses from the
-2-au image.
+The benchmark uses synthetic, face-on Kuiper Belt images to test how well debris-disc
+models recover the known Solar System planets. The [V5 figures and results](followup/jena-top-200/)
+use the debiased Jena catalogue, with the 200 largest debiasing factors excluded and
+2,048 positions sampled per non-resonant orbit. For the 2 au beam, the single-planet
+model gives a minimum mass of 17.8 Earth masses at 26.8 au.
 
-The [Jena catalogue follow-up](followup/jena-top-200/) compares these results
-with the debiased population, including the top-200 weight exclusion and the
-dense orbit sampling check.
-
-## Reproduce the analysis
+## Reproduce the original JPL benchmark
 
 Install [uv](https://docs.astral.sh/uv/), then run:
 
@@ -45,7 +40,7 @@ tests/                 Numerical regression and equation checks
 The original exploratory notebooks, LaTeX build products, repeated plots,
 large REBOUND snapshots, and unused catalogue columns are deliberately absent.
 
-## Analysis choices
+## Original JPL analysis choices
 
 The synthetic images contain surface brightness proportional to surface
 density times `r**-0.5`. After 15 Richardson--Lucy iterations, the radial
@@ -72,7 +67,7 @@ The latter is a spacing-implied mass conditional on `N=4`, not the general
 age-based minimum mass. The code also records the unrounded equation-1 value
 so the approximation introduced by the `0.13` coefficient is transparent.
 
-## Numerical headline (2-au beam)
+## Original JPL results (2 au beam)
 
 | Quantity | Reproduced value |
 |---|---:|

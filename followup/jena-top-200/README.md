@@ -15,6 +15,32 @@ recover radial profiles and compare the two half-maximum crossings of the select
 starting the radial bins at 30 au. The JSON files record all five beam sizes and any
 unavailable edge pairs or fit uncertainties.
 
+## V5 manuscript figures and data
+
+The adopted population excludes the 200 highest weights and uses 2,048 positions per
+non-resonant orbit. The five PDFs are the figures included in V5.
+
+1. [Synthetic Kuiper Belt images](figures/v5/synthetic_images.pdf)
+2. [Recovered radial surface-density profiles](figures/v5/radial_surface_density.pdf)
+3. [Single-planet clearing constraints](figures/v5/single_planet_prediction.pdf)
+4. [Equal-mass planet chains](figures/v5/multi_planet_chains.pdf)
+5. [Four-planet comparison with the Solar System giants](figures/v5/four_giants.pdf)
+
+The [adopted run](results/cut-2048/) contains the numerical edges and planet
+predictions. Its [compressed FITS maps](results/cut-2048/images/) cover all five
+beams on a 0.2 au pixel grid, each normalised to its own peak. The
+`profile_*au.npz` files contain the fitted annulus centres and normalised density
+(`radius`, `density`) and the fitted curve (`smooth_radius`, `fitted`).
+Radii are in au. The profiles use annuli centred at 30.5–58.5 au. Figure 2 shows
+additional points inward to 25 au for display. The unconvolved, debiasing-weighted
+catalogue profile is in [catalogue_surface_density.csv](results/cut-2048/catalogue_surface_density.csv).
+
+In the 2 au result, the minimum mass to clear the gap within the Solar System's
+age is 0.146 Earth masses per planet. Four planets spanning the gap at a spacing
+of 20 mutual Hill radii require 15.7 Earth masses each.
+
+## Comparison runs
+
 | Catalogue | Positions per non-resonant orbit | Beam (au) | Inner edge (au) | Outer edge (au) | Width (au) | Pearce orbit (au) | Pearce mass (Earth masses) |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | Original JPL | 2 | 2 | 37.06 | 47.12 | 10.06 | 32.59 | 20.56 |
