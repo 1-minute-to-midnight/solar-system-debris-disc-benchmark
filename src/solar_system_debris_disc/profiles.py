@@ -292,7 +292,7 @@ def edge_uncertainties(fit, r, draws=5000):
     }
 
 
-def recover_and_fit(filename):
+def recover_and_fit(filename, *, estimate_edges=edge_uncertainties):
     with fits.open(DATA / "profile_fit_images" / filename) as hdul:
         image = np.maximum(hdul[0].data.astype(float), 0.0)
         pixel_scale = float(hdul[0].header["PIXSCALE"])
@@ -342,7 +342,7 @@ def recover_and_fit(filename):
     candidates = [item for item in ranking if item[1].bic <= threshold]
     best_name, best_fit = min(candidates, key=lambda item: (item[1].nvarys, item[1].bic))
     smooth_radius = np.linspace(30.0, 60.0, 1000)
-    edges = edge_uncertainties(best_fit, smooth_radius)
+    edges = estimate_edges(best_fit, smooth_radius)
     return {
         "filename": filename,
         "beam": beam,

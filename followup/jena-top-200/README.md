@@ -39,6 +39,36 @@ In the 2 au result, the minimum mass to clear the gap within the Solar System's
 age is 0.146 Earth masses per planet. Four planets spanning the gap at a spacing
 of 20 mutual Hill radii require 15.7 Earth masses each.
 
+## Reproduce the V5 analysis
+
+From the repository root, install the pinned dependencies with `uv sync --extra test`.
+The published FITS maps and profiles are sufficient to re-create all five manuscript
+figures and independently repeat the profile fits and planet calculations:
+
+```bash
+v5=followup/jena-top-200
+uv run python "$v5/code/make_figures.py" build/jena-v5/figures
+uv run python "$v5/code/analyse.py" fit "$v5/results/cut-2048/images" build/jena-v5/refit
+```
+
+To reproduce the beam maps starting from the orbits, supply the Morgner CSV that
+includes mean anomaly and epoch. Keep that input outside the checkout. The following
+commands use the default exclusion of the 200 highest weights and 2,048 equal-time
+samples per non-resonant orbit:
+
+```bash
+run=build/jena-v5/from-orbits
+uv run python "$v5/code/analyse.py" maps /path/to/tnos_debiased_classified_masses.csv "$run"
+uv run python "$v5/code/analyse.py" fit "$run/images" "$run"
+uv run python "$v5/code/make_figures.py" build/jena-v5/from-orbits-figures --run "$run"
+```
+
+To reproduce the comparison rows below, use `maps --exclude 0` for the full
+population, `--samples 4096` for the denser integration or `--samples 2 --two-random`
+for the original sampling. Use a separate output directory per run. The fit uses the
+existing benchmark profile and inference library. It preserves nominal crossings if
+the covariance estimate fails and records missing crossings explicitly at low resolution.
+
 ## Comparison runs
 
 | Catalogue | Positions per non-resonant orbit | Beam (au) | Inner edge (au) | Outer edge (au) | Width (au) | Pearce orbit (au) | Pearce mass (Earth masses) |
